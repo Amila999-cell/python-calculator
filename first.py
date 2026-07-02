@@ -30,7 +30,7 @@ def calculate():
         result_label.config(text=f"Result: {result}")
 
     except ValueError:
-        messagebox.showerror("Error", "Please enter valid numbers!")
+        messagebox.showerror("Error", "Please enter valid number!")
 
 # Main Window
 root = tk.Tk()
